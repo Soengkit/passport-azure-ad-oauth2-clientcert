@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git://github.com/arieschwartzman/passport-azure-ad-oauth2-clientcert.git"
+    "url": "git+https://github.com/arieschwartzman/passport-azure-ad-oauth2-clientcert.git"
   },
   "keywords": [
     "passport",
